@@ -2,7 +2,7 @@
 **White Paper Series: Advanced Epistemology in Organizational Strategy**  
 **Date:** October 2023  
 **Topic:** Empirical Absence, Inferential Epistemology, and the Limits of Data-Driven Models  
-**Author:** F. Dion, Ph.D. (ORCID: [0009-0008-2558-4897](https://orcid.org/0009-0008-2558-4897))  
+**Author:** Dion Fryson, Ph.D. (ORCID: [0009-0008-2558-4897](https://orcid.org/0009-0008-2558-4897))  
 
 ---
 ## Executive Summary
@@ -168,4 +168,4 @@ The journey toward understanding reality's full nature requires not only increas
 *   **Action:** Train management in "Checking for the Absence of Denial" and recognizing "Systematic Resistance." Move performance reviews from purely metric-based to including "Field Distortion" metrics (how does this person affect the energy and output of those around them?).
 
 ---
-**Formal Citation:** F. Dion, Ph.D. (2023). *The Strategic Value of the Unseen: Leveraging Empirical Absence in Decision Systems and Leadership*. TUOS Press. ORCID: 0009-0008-2558-4897. https://doi.org/10.5281/zenodo.18398642
+**Formal Citation:** Dion Fryson, Ph.D. (2023). *The Strategic Value of the Unseen: Leveraging Empirical Absence in Decision Systems and Leadership*. TUOS Press. ORCID: 0009-0008-2558-4897. https://doi.org/10.5281/zenodo.18398642
